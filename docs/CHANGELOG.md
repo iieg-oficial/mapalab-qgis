@@ -13,6 +13,13 @@ CHANGELOG de aquel repositorio, entre sus versiones 1.117.0 y 1.128.1.
 
 ## [No publicado]
 
+## [0.19.5] - 2026-12-07
+
+### Cambiado
+
+- El complemento deja de marcarse como experimental en `metadata.txt` (#22).
+- Gramática y consistencia del README (#21).
+
 ## [0.19.4] - 2026-12-02
 
 ### Cambiado
