@@ -3,7 +3,7 @@ name=MapaLab
 qgisMinimumVersion=3.40
 qgisMaximumVersion=4.99
 description=Browse and add the geospatial layer catalog of the IIEG Jalisco (MapaLab) in QGIS
-version=0.19.5
+version=0.19.6
 author=Edgar Villarreal, Instituto de Información Estadística y Geográfica de Jalisco
 email=renato.arroyo@iieg.gob.mx
 
@@ -33,6 +33,7 @@ tags=web,wms,wfs,catalog,catalogo,geopackage,mexico,jalisco,iieg,mapalab,inegi,o
 category=Web
 icon=icon.svg
 changelog=
+    0.19.6 README GIFs recorded again with the current interface.
     0.19.5 No longer experimental. README grammar and consistency.
     0.19.4 New contact email for the plugin; the developer is named as author.
     0.19.3 The municipality list also loads when the catalog comes from the cache, with its own
