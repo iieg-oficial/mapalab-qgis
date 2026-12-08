@@ -13,6 +13,14 @@ CHANGELOG de aquel repositorio, entre sus versiones 1.117.0 y 1.128.1.
 
 ## [No publicado]
 
+## [0.19.6] - 2026-12-08
+
+### Cambiado
+
+- Los GIFs del README se vuelven a grabar con la interfaz actual: tarjetas sobre el mapa, filtro de
+  municipio con atajos y píldora de periodo.
+- El README ya no pide activar los complementos experimentales para instalarlo.
+
 ## [0.19.5] - 2026-12-07
 
 ### Cambiado

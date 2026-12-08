@@ -5,7 +5,7 @@
 
 The geospatial layer catalog of the IIEG Jalisco inside QGIS: browse the theme tree, add layers as tiled WMS, filter them by municipality and date, and download them as GeoPackage.
 
-![Searching the catalog, adding a layer, filtering it to the Guadalajara metropolitan area and changing its year](.github/assets/demo.gif)
+![Searching the catalog, adding a layer, filtering it to the Guadalajara metropolitan area from the map card and changing its period](.github/assets/demo.gif)
 
 The plugin reads the same catalog as the MapaLab web viewer of the Institute of Statistical and
 Geographic Information of Jalisco (IIEG, Mexico) — the same tree, search and institutional metadata —
@@ -16,7 +16,7 @@ the server and needs no account.
 
 | From | How |
 |---|---|
-| QGIS plugin manager | Plugins → Manage and Install Plugins → Settings → *Show also experimental plugins*, then search **MapaLab** |
+| QGIS plugin manager | Plugins → Manage and Install Plugins → All, then search **MapaLab** |
 | ZIP | Plugins → Manage and Install Plugins → Install from ZIP, with the zip downloaded from [plugins.qgis.org](https://plugins.qgis.org/plugins/mapalab/) |
 
 It comes set to the IIEG server, `https://iieg.jalisco.gob.mx`, and loads the catalog as soon as the
@@ -51,7 +51,7 @@ feature twice does not duplicate it.
 
 ### Shared maps
 
-![Pasting a shared map link, previewing its layers and adding them to the project](.github/assets/compartido.gif)
+![Pasting a shared map link, previewing its layers and adding them to the project with their map card](.github/assets/compartido.gif)
 
 Paste a link from the web viewer (`…/mapalab/mapa?s=<id>`) or just its 10-letter code. The plugin lists
 the layers before adding them and then loads them into a *Mapa compartido · <id>* group with their
